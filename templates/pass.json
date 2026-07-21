@@ -1,0 +1,25 @@
+{
+    "formatVersion": 1,
+
+    "passTypeIdentifier": "",
+
+    "teamIdentifier": "",
+
+    "organizationName": "",
+
+    "serialNumber": "",
+
+    "description": "",
+
+    "logoText": "",
+
+    "foregroundColor": "rgb(255,255,255)",
+
+    "backgroundColor": "rgb(36,36,36)",
+
+    "labelColor": "rgb(255,255,255)",
+
+    "barcode": {},
+
+    "generic": {}
+}

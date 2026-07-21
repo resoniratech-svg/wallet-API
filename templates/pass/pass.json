@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.example.card",
+  "serialNumber": "DEMO-10001",
+  "teamIdentifier": "ABC123XYZ",
+  "organizationName": "Demo Organization",
+  "description": "Apple Wallet Modular Demo Pass",
+  "logoText": "Apple Wallet Pass",
+  "foregroundColor": "rgb(255, 255, 255)",
+  "backgroundColor": "rgb(15, 23, 42)",
+  "labelColor": "rgb(148, 163, 184)",
+  "generic": {
+    "primaryFields": [
+      {
+        "key": "member",
+        "label": "MEMBER",
+        "value": "John Doe"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "tier",
+        "label": "MEMBERSHIP TIER",
+        "value": "VIP Gold"
+      }
+    ]
+  },
+  "barcodes": [
+    {
+      "format": "PKBarcodeFormatQR",
+      "message": "https://example.com/verify/DEMO-10001",
+      "messageEncoding": "iso-8859-1"
+    }
+  ]
+}
